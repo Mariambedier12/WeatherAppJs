@@ -1,0 +1,184 @@
+.navbar{
+    background-color: #1E202B;
+}
+
+.navbar-brand{
+    font-family: "Roboto" "Open Sans", "sans-serif";
+    font-weight: 700;
+    font-size: 16px;
+    line-height: normal;
+}
+
+.nav-link{
+    font-family: "Roboto" "Open Sans", "sans-serif";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: white;
+}
+
+a:hover{
+    color:#009ad8;
+}
+
+#first{
+    background-image: url(../images/banner.png);
+    background-position: center;
+    background-size: cover;
+}
+
+#first input{
+    background-color: #1E202B;
+}
+
+#first input::placeholder{
+color: white;
+}
+
+.fin-buton{
+    position: relative;
+    padding: 2px 10px;
+    background-color: #009AD8;
+}
+
+#second{
+    background-color: #1E202B;
+}
+
+.one{
+background-color: #323544;
+height: 100%;
+}
+.head{
+    font-family: Roboto, "Open Sans", sans-serif;
+    font-weight: 900;
+    font-size: 14px;
+    line-height: 21px;
+    color: rgb(191, 193, 200);
+}
+
+.infro #degree {
+    color:white;
+    font-family: Roboto, "Open Sans", sans-serif;
+    font-weight: 900;
+    font-size: 90px;
+    line-height: 135px;
+}
+#city{
+    font-family: Roboto, "Open Sans", sans-serif;
+    font-weight: 900;
+    font-size: 18px;
+    line-height: 27px;
+    color: rgb(191, 193, 200);
+    
+}
+
+.two{
+background-color: #262936;
+height: 100%;
+}
+
+.two p{
+    font-family: Roboto, "Open Sans", sans-serif;
+    font-weight: 900;
+    font-size: 14px;
+    line-height: 21px;
+    color: rgb(191, 193, 200);
+}
+
+.lowtom p{
+    font-family: Roboto, "Open Sans", sans-serif;
+    font-weight: 900;
+    font-size: 16px;
+    line-height: 24px;
+    color: rgb(191, 193, 200);
+}
+.two span{
+    font-family: Roboto, "Open Sans", sans-serif;
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 36px;
+    color: white;
+}
+
+.two .nextday{
+    font-family: Roboto, "Open Sans", sans-serif;
+    font-weight: 900;
+    font-size: 14px;
+    line-height: 21px;
+    color: rgb(191, 193, 200);
+}
+
+.custom{
+    font-family: Roboto, "Open Sans", sans-serif;
+    font-weight: 900;
+    font-size: 14px;
+    line-height: 21px;
+    color: rgb(0, 154, 216);
+}
+.three{
+    background-color: #323544;
+    height: 100%;
+}
+
+.three .nextday{
+    font-family: Roboto, "Open Sans", sans-serif;
+    font-weight: 900;
+    font-size: 14px;
+    line-height: 21px;
+    color: rgb(191, 193, 200);
+}
+
+.three p{
+    font-family: Roboto, "Open Sans", sans-serif;
+    font-weight: 900;
+    font-size: 14px;
+    line-height: 21px;
+    color: rgb(191, 193, 200);
+}
+
+.afttom{
+    font-family: Roboto, "Open Sans", sans-serif;
+    font-weight: 900;
+    font-size: 16px;
+    line-height: 24px;
+    color: rgb(191, 193, 200);
+}
+.three span{
+    font-family: Roboto, "Open Sans", sans-serif;
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 36px;
+    color: white;
+}
+.foot{
+    background-color: #262936;
+}
+
+.subscribe input{
+    background-color: #1E202B;
+}
+
+.sub-buton{
+    position: relative;
+    left: 75vh;
+    bottom: 4.5vh;
+    background-color: #009AD8;
+}
+.subscribe input::placeholder{
+    color: white;
+    }
+    
+.icon-team i{
+    color: #009AD8;
+    padding: 10px;
+    border-radius: 50%;
+    margin: 0px 5px;
+    background-color: #000A11;
+    transition: all 0.24s ease-in-out;
+}
+.icon-team i:hover{
+    background-color: #009AD8;
+    color: #ffffff;
+}
+
